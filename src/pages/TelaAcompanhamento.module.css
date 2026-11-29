@@ -1,0 +1,113 @@
+.acompanhamento {
+  display: grid;
+  gap: 16px;
+}
+
+.mapa {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.35) 0 1px, transparent 1px 36px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.35) 0 1px, transparent 1px 36px),
+    #a8b79a;
+  border-radius: 20px;
+  box-shadow: var(--sombra);
+}
+
+.avisoMapa {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  color: #3d4a35;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.painel {
+  padding: 16px;
+  background: var(--cor-branco);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+}
+
+.dados {
+  display: grid;
+  margin-top: 1em;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+
+.dados dt {
+  color: var(--cor-texto-suave);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.dados dd {
+  margin: 4px 0 0;
+  font-weight: 700;
+}
+
+.tituloItinerario {
+  margin: 0 0 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.itinerario {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 1.1fr);
+  gap: 16px;
+}
+
+.resumo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--cor-texto-suave);
+  font-size: 0.7rem;
+}
+
+.resumo p {
+  margin: 0;
+}
+
+.paradas {
+  margin: 0;
+  padding: 0;
+  font-size: 0.7rem;
+  list-style: none;
+}
+
+@media (min-width: 1024px) {
+  .acompanhamento {
+    grid-template-columns: 1.4fr 1fr;
+    align-items: start;
+    gap: 24px;
+  }
+
+  .lateralAcompanhamento {
+    display: grid;
+    gap: 16px;
+  }
+
+  .mapa {
+    aspect-ratio: 16 / 11;
+  }
+
+  .tituloItinerario {
+    font-size: 1rem;
+  }
+
+  .paradas,
+  .resumo {
+    font-size: 0.85rem;
+  }
+}

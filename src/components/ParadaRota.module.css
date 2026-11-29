@@ -1,0 +1,73 @@
+.parada {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  min-height: 28px;
+  padding-right: 4px;
+  text-align: right;
+}
+
+.parada::before {
+  position: absolute;
+  top: 0;
+  right: 9px;
+  bottom: 0;
+  width: 3px;
+  background: #d9d9d9;
+  content: '';
+}
+
+.parada:first-child::before {
+  top: 50%;
+}
+
+.parada:last-child::before {
+  bottom: 50%;
+}
+
+.paradaPercorrida::before {
+  background: var(--cor-amarelo);
+}
+
+.pontoParada {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  background: #d9d9d9;
+  border-radius: 50%;
+}
+
+.paradaGaragem .pontoParada {
+  background: #8a8a8a;
+}
+
+.paradaOnibus {
+  font-weight: 700;
+}
+
+.paradaOnibus .pontoParada {
+  background: var(--cor-branco);
+  border: 3px solid var(--cor-texto);
+}
+
+.paradaDoAluno {
+  font-weight: 700;
+}
+
+.paradaDoAluno .pontoParada {
+  background: var(--cor-azul);
+}
+
+.paradaDestino .pontoParada {
+  background: #2fb344;
+}
+
+@media (min-width: 1024px) {
+  .parada {
+    min-height: 34px;
+  }
+}

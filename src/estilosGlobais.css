@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+:root {
+  --fundoEntrar: #2279db;
+  --fundoPagina: #f4e7ae;
+  --amarelo-botao: #ffc43b;
+  --azul-escuro-cartao: #132f4e;
+  --cinza: #e6e6e6;
+
+  --menu-azul: #2077da;
+  --menu-amarelo: #ffc53d;
+  --menu-branco: #ffffff;
+  --menu-texto: #111111;
+  --menu-borda: #d9d9d9;
+  --menu-sombra: 0 2px 6px rgba(0, 0, 0, 0.18);
+  --menu-largura-lateral: 205px;
+  --menu-altura-inferior: 64px;
+
+  --cor-fundo: #f3e6ab;
+  --cor-azul: #2077da;
+  --cor-azul-escuro: #1a5fae;
+  --cor-amarelo: #ffc53d;
+  --cor-branco: #ffffff;
+  --cor-texto: #111111;
+  --cor-texto-suave: #6b6b6b;
+  --cor-cinza-botao: #e6e6e6;
+  --cor-verde-fundo: #c1e8c3;
+  --cor-verde-texto: #2e7d32;
+  --cor-vermelho-fundo: #f6d5d5;
+  --cor-vermelho-texto: #e01010;
+  --cor-cinza-fundo: #dad6d4;
+  --cor-cinza-texto: #777777;
+  --raio: 12px;
+  --sombra: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--fundoPagina);
+  font-family: 'Ubuntu', sans-serif;
+  color: var(--cor-texto);
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--cor-azul);
+  outline-offset: 2px;
+}
+
+.btn {
+  min-height: 44px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--azul-escuro-cartao);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primario {
+  background-color: var(--amarelo-botao);
+  border: none;
+  border-radius: 16px;
+}
+
+.btn-contorno {
+  background-color: transparent;
+  border: 2px solid black;
+}

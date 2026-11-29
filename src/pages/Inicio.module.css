@@ -1,0 +1,165 @@
+.paginaInicio {
+  min-height: 100vh;
+}
+
+.logo {
+  margin-top: 15%;
+  margin-inline: 5%;
+}
+
+.saudacaoAluno {
+  margin-top: 5%;
+  margin-inline: 5%;
+  color: #000000;
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.nomeCampus {
+  margin-inline: 5%;
+  color: #e3bd61;
+  font-size: 20px;
+}
+
+.cartaoTransporte {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 356px;
+  height: 367px;
+  margin: 7% auto 0;
+  color: var(--bs-card-color, #000000);
+  background-color: var(--azul-escuro-cartao);
+  background-clip: border-box;
+  border: var(--bs-card-border-width, 1px) solid var(--bs-card-border-color, rgba(0, 0, 0, 0.175));
+  border-radius: 20px;
+}
+
+.cabecalhoCartao {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 0;
+  padding: var(--bs-card-cap-padding-y, 0.5rem) var(--bs-card-cap-padding-x, 1rem);
+  color: var(--bs-card-cap-color, inherit);
+  background-color: var(--bs-card-cap-bg, rgba(33, 37, 41, 0.03));
+  border-bottom: none;
+}
+
+.nomeRota {
+  margin-block: 0;
+  margin-inline: 5%;
+  color: white !important;
+  font-size: 16px !important;
+}
+
+.containerEstimativa {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+  margin-left: 20px;
+  color: white;
+}
+
+.colunaInformacoes {
+  display: flex;
+  flex-direction: column;
+}
+
+.rotuloPequeno {
+  margin-bottom: 2px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.tempoEstimado {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.destinoEstimado {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.textoAviso {
+  margin: 0 4% 24px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.rodape {
+  display: flex;
+  gap: 12px;
+}
+
+.botao {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.verNoMapa {
+  margin-left: 4%;
+  color: #000000;
+  background-color: var(--amarelo-botao);
+  border: none;
+}
+
+.alterar {
+  margin-right: 4%;
+  color: #ffffff;
+  background-color: transparent;
+  border: 2px solid #ffffff;
+}
+
+.alterar:hover,
+.alterar:active {
+  color: #ffffff;
+  background-color: transparent;
+  border-color: #ffffff;
+}
+
+.cartaoAvisos {
+  width: 356px;
+  height: 250px;
+  margin: 7% auto 30%;
+  background-color: white;
+  border-radius: 20px;
+}
+
+.linhaTituloCartao {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-right: 4%;
+  margin-left: 4%;
+}
+
+.tituloCartaoAvisos {
+  margin-top: 4%;
+  color: #000000 !important;
+  font-size: 20px !important;
+  font-weight: bold;
+}
+
+.verTodos {
+  margin-top: 5%;
+  color: #000000;
+  font-size: 12px;
+  font-weight: bold;
+}

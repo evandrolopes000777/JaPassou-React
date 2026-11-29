@@ -1,0 +1,28 @@
+.seletorPresenca {
+  display: flex;
+  margin: 0 4% 24px;
+  padding: 5px;
+  background-color: #d9d9d952;
+  border-radius: 12px;
+}
+
+.seletorPresenca input[type='radio'] {
+  display: none;
+}
+
+.opcao {
+  flex: 1;
+  padding: 15px 0;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.seletorPresenca input:checked + .opcao {
+  color: #000000;
+  background-color: var(--amarelo-botao);
+}

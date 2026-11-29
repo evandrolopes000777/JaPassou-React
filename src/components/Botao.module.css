@@ -1,0 +1,13 @@
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+}
+
+.primario,
+.secundario,
+.contorno {
+  border-radius: 16px;
+}

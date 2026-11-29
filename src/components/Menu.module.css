@@ -1,0 +1,128 @@
+.menuInferior,
+.menuInferior *,
+.menuLateral,
+.menuLateral * {
+  box-sizing: border-box;
+}
+
+.menuInferior a,
+.menuLateral a {
+  color: var(--menu-texto);
+  text-decoration: none;
+}
+
+.menuInferior a:focus-visible,
+.menuLateral a:focus-visible {
+  outline: 3px solid var(--menu-azul);
+  outline-offset: 2px;
+}
+
+.menuInferior {
+  position: fixed;
+  z-index: 1030;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: var(--menu-altura-inferior);
+  background: var(--menu-branco);
+  border-top: 1px solid var(--menu-borda);
+}
+
+.menuInferior a {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.menuInferior a[aria-current='page'] {
+  color: var(--menu-azul);
+}
+
+.menuInferior svg {
+  width: 26px;
+  height: 26px;
+}
+
+.menuLateral {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .menuInferior {
+    display: none;
+  }
+
+  .menuLateral {
+    position: fixed;
+    z-index: 1030;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    width: var(--menu-largura-lateral);
+    padding: 24px 16px;
+    background: var(--menu-azul);
+  }
+
+  .logoMenuLateral {
+    margin: 8px 0 48px;
+    padding-left: 8px;
+    color: var(--menu-branco);
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .logoMenuLateral span {
+    display: inline-block;
+    margin-right: 2px;
+    padding: 0 6px;
+    color: var(--menu-texto);
+    background: var(--menu-amarelo);
+    border-radius: 8px;
+  }
+
+  .menuLateral nav {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .menuLateral nav a {
+    display: block;
+    padding: 10px 12px;
+    background: var(--menu-branco);
+    border-radius: 8px;
+    box-shadow: var(--menu-sombra);
+    font-weight: 500;
+    text-align: center;
+  }
+
+  .menuLateral nav a:hover {
+    background-color: #d9d9d9;
+  }
+
+  .menuLateral nav a[aria-current='page'] {
+    background: var(--menu-amarelo);
+  }
+
+  .menuLateral nav a[aria-current='page']:hover {
+    background-color: #f8b519;
+  }
+
+  .sair {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 24px;
+    border-top: 1px solid rgba(0, 0, 0, 0.35);
+    font-size: 0.85rem;
+  }
+}

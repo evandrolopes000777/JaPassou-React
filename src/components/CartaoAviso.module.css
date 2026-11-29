@@ -1,0 +1,50 @@
+.aviso {
+  width: 100%;
+}
+
+.categoria {
+  margin-inline: 5%;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.importante {
+  color: #ff0000;
+}
+
+.seguranca {
+  color: #26b72f;
+}
+
+.comunicacao {
+  color: #2d8fcc;
+}
+
+.linhaTitulo {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-right: 4%;
+  margin-left: 4%;
+}
+
+.destaque,
+.secundario {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.destaque {
+  color: #000000;
+}
+
+.secundario {
+  color: #757575;
+}
+
+.linha {
+  margin-top: 0;
+  margin-right: 5%;
+  margin-left: 5%;
+}

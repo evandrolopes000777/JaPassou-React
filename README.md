@@ -1,16 +1,39 @@
-# React + Vite
+# JáPassou? — React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto de interface do JáPassou? desenvolvido com React, Vite e Bootstrap.
 
-Currently, two official plugins are available:
+## Requisitos
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Node.js
+- npm
 
-## React Compiler
+## Como executar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Instale as dependências e inicie o servidor de desenvolvimento:
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```
+
+Para conferir o código com o ESLint:
+
+```bash
+npm run lint
+```
+
+## Telas
+
+- Entrar: `#/entrar`
+- Cadastro: `#/cadastro`
+- Início: `#/inicio`
+- Busca de rotas e favoritos: `#/rotas`
+- Acompanhamento: `#/acompanhamento?rota=centro`
+
+Os componentes reutilizáveis ficam em `src/components/`, e as telas ficam em `src/pages/`.

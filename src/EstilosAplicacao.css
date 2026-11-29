@@ -1,0 +1,23 @@
+.aplicacao {
+  min-height: 100vh;
+}
+
+.aplicacaoComMenu {
+  background-color: var(--cor-fundo);
+}
+
+.aplicacaoComMenu:not(.aplicacaoInicio) {
+  line-height: normal;
+}
+
+.aplicacaoInicio {
+  padding-bottom: var(--menu-altura-inferior);
+  background-color: var(--fundoPagina);
+}
+
+@media (min-width: 1024px) {
+  .aplicacaoInicio {
+    padding-bottom: 0;
+    padding-left: var(--menu-largura-lateral);
+  }
+}

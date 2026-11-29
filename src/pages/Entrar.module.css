@@ -1,0 +1,149 @@
+.paginaEntrar {
+  --entrar-fundo: #121212;
+  --entrar-azul: #1e6fd9;
+  --entrar-azul-escuro: #1859ad;
+  --entrar-amarelo: #ffc43d;
+  --entrar-amarelo-hover: #ffd266;
+  --entrar-texto-escuro: #111111;
+  --entrar-branco: #ffffff;
+  --entrar-placeholder: #6b6b6b;
+  background-color: var(--entrar-azul);
+  font-family: 'Ubuntu', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.painelEntrar {
+  max-width: 26rem;
+  min-height: 100dvh;
+  padding: 2rem 1.25rem;
+  color: var(--entrar-branco);
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.logoEntrar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  margin-bottom: 2.5rem !important;
+  font-size: clamp(2rem, 9vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.logoEntrarJa {
+  display: inline-block;
+  padding: 0.12em 0.2em 0.16em;
+  color: var(--entrar-texto-escuro);
+  background-color: var(--entrar-amarelo);
+  border-radius: 0.3em;
+}
+
+.logoEntrarNome {
+  color: var(--entrar-branco);
+}
+
+.rotuloEntrar {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--entrar-branco);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.paginaEntrar :global(.form-control) {
+  min-height: 3.25rem;
+  padding: 0.75rem 1rem;
+  color: var(--entrar-texto-escuro);
+  background-color: var(--entrar-branco);
+  border: 2px solid transparent;
+  border-radius: 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.paginaEntrar :global(.form-control)::placeholder {
+  color: var(--entrar-placeholder);
+  opacity: 1;
+}
+
+.paginaEntrar :global(.form-control):focus {
+  color: var(--entrar-texto-escuro);
+  background-color: var(--entrar-branco);
+  border-color: var(--entrar-amarelo);
+  box-shadow: 0 0 0 0.25rem rgba(255, 196, 61, 0.45);
+}
+
+.esqueciSenha {
+  margin: 2.25rem 0;
+}
+
+.linkEntrar {
+  color: var(--entrar-branco);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.linkEntrar:hover,
+.linkEntrar:focus-visible {
+  color: var(--entrar-amarelo);
+}
+
+.linkEntrar:focus-visible {
+  outline: 2px solid var(--entrar-amarelo);
+  outline-offset: 4px;
+  border-radius: 0.25rem;
+}
+
+.botaoEntrar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.5rem;
+  padding: 0.75rem 1rem;
+  border: 2px solid transparent;
+  border-radius: 1rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.botaoEntrar:focus-visible {
+  outline: 3px solid var(--entrar-branco);
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+.botaoEntrarPrincipal {
+  color: var(--entrar-texto-escuro);
+  background-color: var(--entrar-amarelo);
+  border-color: var(--entrar-amarelo);
+}
+
+.botaoEntrarPrincipal:hover,
+.botaoEntrarPrincipal:active {
+  color: var(--entrar-texto-escuro);
+  background-color: var(--entrar-amarelo-hover);
+  border-color: var(--entrar-amarelo-hover);
+}
+
+.botaoEntrarSecundario {
+  color: var(--entrar-branco);
+  background-color: var(--entrar-azul);
+  border-color: var(--entrar-branco);
+}
+
+.botaoEntrarSecundario:hover,
+.botaoEntrarSecundario:active {
+  color: var(--entrar-branco);
+  background-color: var(--entrar-azul-escuro);
+  border-color: var(--entrar-branco);
+}
+
+@media (min-width: 576px) {
+  .painelEntrar {
+    min-height: 0;
+    padding: 3rem 2.5rem;
+  }
+}

@@ -1,0 +1,123 @@
+.controles {
+  display: grid;
+  grid-template-areas: 'abas' 'filtros';
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.abas {
+  display: grid;
+  grid-area: abas;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  background: var(--cor-branco);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+}
+
+.aba {
+  padding: 10px 8px;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.aba[aria-selected='true'] {
+  color: var(--cor-branco);
+  background: var(--cor-azul);
+}
+
+.aba:not([aria-selected='true']):hover {
+  color: #000000;
+  background-color: rgba(0, 0, 0, 0.05);
+  transition: background-color 0.2s ease;
+}
+
+.filtros {
+  display: flex;
+  grid-area: filtros;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--cor-branco);
+  border: 1px solid #8a8a8a;
+  border-radius: 8px;
+}
+
+.campo select {
+  padding: 8px 10px;
+  border: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.campo input {
+  padding: 14px 12px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vazio {
+  padding: 24px 12px;
+  color: var(--cor-texto-suave);
+  background: var(--cor-branco);
+  border-radius: var(--raio);
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .controles {
+    grid-template-areas: 'filtros abas';
+    grid-template-columns: minmax(280px, 1fr) auto;
+    align-items: start;
+    margin-bottom: 32px;
+  }
+
+  .abas {
+    grid-template-columns: auto auto;
+    gap: 12px;
+    padding: 6px;
+    border-radius: 14px;
+  }
+
+  .aba {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+  }
+
+  .filtros {
+    max-width: 420px;
+    flex-direction: column-reverse;
+    gap: 8px;
+  }
+
+  .campo select {
+    max-width: 200px;
+  }
+}

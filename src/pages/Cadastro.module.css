@@ -1,0 +1,170 @@
+.paginaCadastro {
+  --cadastro-fundo: #121212;
+  --cadastro-painel: #f5e9b5;
+  --cadastro-amarelo: #ffc43d;
+  --cadastro-amarelo-hover: #ffd266;
+  --cadastro-texto: #111111;
+  --cadastro-branco: #ffffff;
+  --cadastro-borda: #1a1a1a;
+  background-color: var(--cadastro-painel);
+  font-family: 'Ubuntu', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.painelCadastro {
+  max-width: 26rem;
+  padding: 1.25rem 1.25rem 2rem;
+  color: var(--cadastro-texto);
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.voltarCadastro {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--cadastro-branco);
+  border-radius: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.voltarCadastro:hover {
+  background-color: var(--cadastro-amarelo);
+}
+
+.voltarCadastro:focus-visible {
+  outline: 3px solid var(--cadastro-texto);
+  outline-offset: 3px;
+}
+
+.tituloCadastro {
+  margin: 1rem 0 1.5rem;
+  font-size: clamp(1.75rem, 8vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.rotuloCadastro {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--cadastro-texto);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.paginaCadastro :global(.form-control),
+.campoCadastro {
+  min-height: 3.25rem;
+  padding: 0.75rem 1rem;
+  color: var(--cadastro-texto);
+  background-color: var(--cadastro-branco);
+  border: 1px solid var(--cadastro-borda);
+  border-radius: 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.paginaCadastro :global(.form-control):focus,
+.campoCadastro:focus {
+  color: var(--cadastro-texto);
+  background-color: var(--cadastro-branco);
+  border-color: var(--cadastro-texto);
+  box-shadow: 0 0 0 0.25rem rgba(255, 196, 61, 0.7);
+}
+
+.selecaoCadastro {
+  padding-right: 2.75rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.paginaCadastro input[type='date']::-webkit-calendar-picker-indicator {
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  cursor: pointer;
+  background: url('/assets/icon/SVGs/Calendario.svg') no-repeat center / contain;
+}
+
+.caixaCadastro {
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-top: 0.1rem !important;
+  background-color: var(--cadastro-branco);
+  border: 1px solid var(--cadastro-borda);
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.caixaCadastro:checked {
+  background-color: var(--cadastro-amarelo);
+  border-color: var(--cadastro-borda);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23111' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3E%3C/svg%3E");
+}
+
+.caixaCadastro:focus {
+  border-color: var(--cadastro-texto);
+  box-shadow: 0 0 0 0.25rem rgba(255, 196, 61, 0.7);
+}
+
+.textoTermosCadastro {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.botaoCadastro {
+  min-height: 3.25rem;
+  padding: 0.75rem 1rem;
+  color: var(--cadastro-texto);
+  background-color: var(--cadastro-amarelo);
+  border: 2px solid var(--cadastro-amarelo);
+  border-radius: 1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.botaoCadastro:hover,
+.botaoCadastro:active {
+  color: var(--cadastro-texto);
+  background-color: var(--cadastro-amarelo-hover);
+  border-color: var(--cadastro-amarelo-hover);
+}
+
+.botaoCadastro:focus-visible {
+  color: var(--cadastro-texto);
+  outline: 3px solid var(--cadastro-texto);
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+.rodapeCadastro {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.linkCadastro {
+  color: var(--cadastro-texto);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.linkCadastro:hover {
+  color: var(--cadastro-texto);
+  text-decoration-thickness: 2px;
+}
+
+.linkCadastro:focus-visible {
+  outline: 2px solid var(--cadastro-texto);
+  outline-offset: 4px;
+  border-radius: 0.25rem;
+}
+
+@media (min-width: 576px) {
+  .painelCadastro {
+    padding: 2rem 2.5rem 2.5rem;
+  }
+}

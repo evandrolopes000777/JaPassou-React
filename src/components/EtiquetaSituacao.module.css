@@ -1,0 +1,37 @@
+.etiqueta {
+  display: inline-block;
+  border-radius: 999px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.rota {
+  padding: 2px 12px;
+  font-size: 0.75rem;
+}
+
+.inicio {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+
+.circulacao {
+  color: var(--cor-verde-texto);
+  background: var(--cor-verde-fundo);
+}
+
+.atrasado {
+  color: var(--cor-vermelho-texto);
+  background: var(--cor-vermelho-fundo);
+}
+
+.parado {
+  color: var(--cor-cinza-texto);
+  background: var(--cor-cinza-fundo);
+}
+
+.inicio.circulacao {
+  color: #38c441;
+  background: #c6e5c8;
+}
